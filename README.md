@@ -32,7 +32,7 @@ It focuses on the real release problem:
 ## Local development
 
 ```powershell
-Set-Location "C:\Users\chaus\dev\repos\aeo-citation-gap-finder"
+cd aeo-citation-gap-finder
 npm install
 npm run dev
 ```
